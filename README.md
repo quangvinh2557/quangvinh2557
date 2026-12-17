@@ -16,7 +16,7 @@
 
 🎓 Majoring in **Computer Science**, at **University of Information Technology (UIT)**
 
-💻 Passionate about **Computer Science, C++ Programming, and Artificial Intelligence**
+💻 Passionate about **Computer Science, Machine Learning, and Artificial Intelligence**
 
 🚀 I love solving problems and creating real-world projects
 
